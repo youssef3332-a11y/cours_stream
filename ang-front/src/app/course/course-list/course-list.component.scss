@@ -1,0 +1,21 @@
+/* Simple layout for course list using global helpers */
+
+.course-list-page {
+	@extend .page-content;
+}
+
+.course-list-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 1rem;
+}
+
+.course-list-title {
+	font-size: 1.4rem;
+	font-weight: 600;
+}
+
+.course-list-grid {
+	@extend .grid-courses;
+}
